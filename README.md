@@ -114,7 +114,9 @@ Testing my own work found real problems. Each one is documented rather than hidd
 
 \- Query 07: cohorts are small and differences are within noise; this is a negative result, reported as such.
 
-\- Query 08: most portfolios hold only 2 assets, so high concentration is nearly automatic. The collateral half of the "reckless" rule (30% or more of a portfolio pledged) never fires, because no holding or loan in the synthetic data is pledged (0 of each). RECKLESS\_CONCENTRATION is therefore driven only by loan delinquency (DPD over 30).- Query 10: only 120 sells. The classifier never contradicts the stored label where it makes a call (42 of 42 distress, 31 of 31 rebalance), but it recovers 42 of 73 stored-distress sales (about 58%). The 60-day window and the Jan-Mar tax-harvest rule are my assumptions.
+\- Query 08: most portfolios hold only 2 assets, so high concentration is nearly automatic. Collateral rule status: \*\*\[EDIT: write the result of the pledged-holdings check here]\*\*.
+
+\- Query 10: only 120 sells. The classifier never contradicts the stored label where it makes a call (42 of 42 distress, 31 of 31 rebalance), but it recovers 42 of 73 stored-distress sales (about 58%). The 60-day window and the Jan-Mar tax-harvest rule are my assumptions.
 
 \- Thresholds (DPD > 30, repayment < 60%, score bands) are my choices, not calibrated on real defaults.
 
